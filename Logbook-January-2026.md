@@ -9,7 +9,7 @@
 
 ### CI (PV)
 
-- Opened [ci: add --quiet flag to nix commands #64][64]
+- Merged [ci: add --quiet flag to nix commands #64][64]
 
 [62]: https://github.com/cardano-foundation/moog/pull/62
 [63]: https://github.com/cardano-foundation/moog/pull/63
