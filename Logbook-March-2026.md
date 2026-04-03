@@ -37,6 +37,12 @@
 - Opened [#82][i82] — migrate mkdocs gh-deploy to mkdocs-deploy wrapper
 - Opened [#84][i84] — aarch64 tarball CI broken — cachix cache eviction of GHC cross-compiler
 
+## Monday 30th
+
+### MPFS client migration (PV)
+
+- Opened [#85][i85] — Migrate MPFS client to cardano-mpfs-offchain
+
 [75]: https://github.com/cardano-foundation/moog/pull/75
 [77]: https://github.com/cardano-foundation/moog/pull/77
 [79]: https://github.com/cardano-foundation/moog/pull/79
@@ -48,3 +54,4 @@
 [i80]: https://github.com/cardano-foundation/moog/issues/80
 [i82]: https://github.com/cardano-foundation/moog/issues/82
 [i84]: https://github.com/cardano-foundation/moog/issues/84
+[i85]: https://github.com/cardano-foundation/moog/issues/85
