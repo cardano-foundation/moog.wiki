@@ -1,10 +1,22 @@
 # Logbook — May 2026
 
+> **Week of May 4** — A quiet week with a single exploratory spike: Darwin Homebrew
+> packaging. The goal is to make moog installable via `brew` on macOS without
+> requiring Nix, broadening the operator audience. No decisions yet — the spike
+> stays open while other priorities take shape.
+
 ## Wednesday 6th
 
 ### Homebrew packaging spike (PV)
 
 - Opened [Spike Darwin Homebrew packaging action #91][91]
+
+> **Week of May 11** — Reliability work: two stale bugs in Antithesis email
+> parsing were fixed (integer duration wire format, missed result emails), and
+> multi-tenant Antithesis support landed — moog can now orchestrate across more
+> than one tenant. The week also opened the first spike at booting tokens from
+> verified on-chain facts, signalling the coming v2 direction, and shipped the
+> end-boundary canary to close the test-run lifecycle.
 
 ## Wednesday 13th
 
@@ -27,11 +39,24 @@
 
 - Merged [feat(mpfs): add end boundary canary #99][99]
 
+> **Week of May 18** — A maintenance week: CI was repaired after the libsodium
+> fork install broke the no-Nix build path. The file-backed agent configuration
+> spec was opened, setting the stage for the larger agent overhaul next week.
+
 ## Monday 18th
 
 ### CI repair (PV)
 
 - Merged [fix(ci): repair libsodium fork install in no-Nix build #100][100]
+
+> **Week of May 25** — The most productive week of the period. Moog was aligned
+> with GHC 9.12.3 and Cardano 10.7, fault-exclusion parameters were made
+> first-class via docker-compose labels, GitHub OAuth was added for team
+> authentication, and the Spec Kit SDD scaffold was ratified. On Friday the
+> Antithesis proxy daemon shipped in full — a new service that moog deploys to
+> forward Antithesis API calls, enabling the `antithesis runs` CLI and unlocking
+> richer observability. v0.5.1.0 through v0.5.1.2 were all cut by Saturday,
+> closing out a long queue of reliability fixes validated against live state.
 
 ## Monday 25th
 
