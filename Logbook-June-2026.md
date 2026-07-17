@@ -138,6 +138,16 @@
 
 - Merged [ci: run x86_64 release build on nix-enabled-runners #214][214]
 
+> **Week of Jun 29** — The integration test harness moved onto the new stack: the e2e
+> harness was migrated to the new MPFS with hermetic e2e CI running on moog-v2, closing out
+> the harness-migration epic.
+
+## Monday 30th
+
+### Hermetic e2e harness on moog-v2 (PV)
+
+- Merged [Migrate the e2e harness to the new MPFS + hermetic e2e CI on moog-v2 #197][197] — migrate the e2e harness to the new MPFS and run hermetic e2e CI on moog-v2 (closes #186)
+
 [143]: https://github.com/cardano-foundation/moog/pull/143
 [145]: https://github.com/cardano-foundation/moog/pull/145
 [154]: https://github.com/cardano-foundation/moog/pull/154
@@ -164,6 +174,7 @@
 [193]: https://github.com/cardano-foundation/moog/pull/193
 [194]: https://github.com/cardano-foundation/moog/pull/194
 [196]: https://github.com/cardano-foundation/moog/pull/196
+[197]: https://github.com/cardano-foundation/moog/pull/197
 [198]: https://github.com/cardano-foundation/moog/pull/198
 [202]: https://github.com/cardano-foundation/moog/pull/202
 [203]: https://github.com/cardano-foundation/moog/pull/203
